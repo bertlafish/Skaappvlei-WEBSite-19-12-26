@@ -1,0 +1,9 @@
+.language-bar{display:flex;align-items:center;justify-content:center;gap:4px;background:#193d3c;padding:5px;color:#fffef9}
+.language-bar button{font:600 13px/1.2 system-ui,sans-serif;letter-spacing:.01em;padding:8px 16px;border:0;border-radius:30px;cursor:pointer;color:inherit;background:transparent}
+.language-bar button:hover{ text-decoration:underline }
+.language-bar button[aria-pressed=true]{background:#f8f6ef;color:#193d3c}
+.language-bar button:focus-visible{outline:2px solid #ecac72;outline-offset:1px}
+#branches .language-bar{width:fit-content;margin:14px auto;border-radius:26px}
+html:lang(af) .site-header nav{flex-wrap:wrap;row-gap:4px}
+html:lang(af) h2,html:lang(af) h3{overflow-wrap:anywhere}
+@media(max-width:540px){html:lang(af) #branches-title{font-size:clamp(26px,9vw,44px)}}
